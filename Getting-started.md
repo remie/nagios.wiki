@@ -5,7 +5,7 @@ In order to start creating your Nagios configuration using TypeScript, you will 
 - NodeJS 6.4+
 - Docker
 
-# Installation
+## Installation
 
 The best way to start is to install the NPM package globally:
 
