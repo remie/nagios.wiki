@@ -1,5 +1,3 @@
-**Table of Contents**
-***
 * [Introduction](http://github.com/remie/nagios/wiki/Home/)
 * [Getting started](http://github.com/remie/nagios/wiki/Getting-started)
 * [Decorators & Interfaces](http://github.com/remie/nagios/wiki/Decorators-&-interfaces)
