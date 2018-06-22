@@ -3,7 +3,7 @@ The goal of this project is to cross the bridge between IT operations staff that
 
 In my entire professional life, I've never seen any developer actively contributing to a Nagios configuration. To me, that does not make sense as systems and application monitoring should be an integral part of the development cycle. As such, this should be a shared responsibility between IT operations staff and developers.
 
-To accomplish this, we need to make sure that developers actually understand Nagios and feel comfortable contributing to it. What better way to do this than to treat the Nagios configuration as any other application by using a present day technology stack and the same development best practices they are accustomed to.
+To accomplish this, we need to make sure that developers actually understand the Nagios configuration and feel comfortable contributing to it. What better way to do this than to treat the Nagios configuration as any other application by using a present day technology stack and the same development best practices they are accustomed to.
 
 That technology stack ended up being NodeJS+TypeSript, a custom CLI and Nagios running on Docker.
 
