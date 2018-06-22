@@ -13,5 +13,6 @@ The end goal of this project was to be able to run `npm test` and `npm start` li
 Although the project is still in BETA, that goal has been met. If you're curious to start using this project, continue reading the [Getting Started](https://github.com/remie/nagios/wiki/Getting-started). For more advanced topics, see the Table of Contents in the sidebar 👉
 
 # 🎉🎉 Acknowledgements 🎉🎉
-A big shoutout to the development team of Guidion, which served as a guinee pig for this project. They provided real-life examples, good discussions on architecture and a clear direction on what a developer would expect out of working with Nagios.
-Like any other tech company, they are always looking for good people. If you fancy working in an inspiring environment that incubated this project, check out their career site (sorry, dutch site only):
+A big shoutout to the development team of [Guidion](https://guidion.com), which served as a guinee pig for this project. They provided real-life examples, good discussions on architecture and a clear direction on what a developer would expect out of working with Nagios.
+
+Like any other tech company, they are always looking for good people. If you fancy working in an inspiring environment that incubated this project, check out [their career site](https://werkenbijguidion.com) (sorry, dutch site only)
