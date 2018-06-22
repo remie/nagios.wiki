@@ -6,7 +6,7 @@ To accomplish this, we need to make sure that developers actually understand the
 
 That technology stack ended up being NodeJS+TypeSript, a custom CLI and Nagios running on Docker, hence the project title:
 
-## Nagios Core+Docker+TypeScript = 🤔😊😍
+# Nagios Core+Docker+TypeScript = 🤔😊😍
 
 The end goal of this project was to be able to run `npm test` and `npm start` like you would with any other application and have it validate the Nagios configuration and start a Nagios instance respectively.
 
