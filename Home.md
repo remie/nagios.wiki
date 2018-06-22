@@ -10,4 +10,4 @@ That technology stack ended up being NodeJS+TypeSript, a custom CLI and Nagios r
 # Nagios Core+Docker+TypeScript = 🤔😊😍
 The end goal of this project was to be able to run `npm test` and `npm start` like you would with any other application and have it validate the Nagios configuration and start a Nagios instance respectively.
 
-Although the project is still in BETA, that goal has been met. If you're curious to start using this project, continue reading the [Getting Started](https://github.com/remie/nagios/wiki/Getting-started). For more advanced topics, see the Table of Contents in the sidebar.
+Although the project is still in BETA, that goal has been met. If you're curious to start using this project, continue reading the [Getting Started](https://github.com/remie/nagios/wiki/Getting-started). For more advanced topics, see the Table of Contents in the sidebar 👉
