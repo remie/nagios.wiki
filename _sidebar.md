@@ -2,7 +2,8 @@
 ***
 * Introduction
 * Getting started
-* Decorators
+* Decorators & Interfaces
+* Object Classes
 * Object inheritance
 * Writing checks
 * Command Line Interface
