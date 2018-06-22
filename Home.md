@@ -1,1 +1,1 @@
-# Nagios Core+Docker+TypeScript = 🤔😊😍
+Nagios Core+Docker+TypeScript = 🤔😊😍
