@@ -25,30 +25,42 @@ Here you will see many host object definition fields set to the class by the JSO
 
 ## Class decorators
 
-`@Nagios(configuration: Nagios, cgi?: Cgi, resource?: Resource)`
-Tells the command-line interface that this is the entry point for the Nagios configuration. It will compile the class to a `nagios.cfg` file in the output directory. 
+### `@Nagios(configuration: Nagios, cgi?: Cgi, resource?: Resource)`
 
-If provided, the `cgi` and `resources` parameters will result in a `cgi.cfg` and `resources.cfg` file to be placed in the output directory. The `resources.cfg` file will be referenced from the `resource_file` main configuration file option.
+The Nagios decorator tells the command-line interface that this is the entry point for the Nagios configuration. It will compile the class to a `nagios.cfg` file in the output directory. If provided, the `cgi` and `resources` parameters will result in a `cgi.cfg` and `resources.cfg` file to be placed in the output directory. The `resources.cfg` file will be referenced from the `resource_file` main configuration file option.
 
-*Parameters*
-_configuration_: a JSON object with any of the options in the [main configuration file](https://assets.nagios.com/downloads/nagioscore/docs/nagioscore/4/en/configmain.html).
-_cgi_: a JSON object with any of the options in the [CGI file](https://assets.nagios.com/downloads/nagioscore/docs/nagioscore/4/en/configcgi.html) (optional)
-resources_: a JSON object with that can be used to specify $USERn$ macro definitions. It is highly recommended to use environment variables to protect sensitive information (you can use `process.env` in the JSON object) (optional)
+**`configuration: Nagios`** a JSON object with any of the options in the [main configuration file](https://assets.nagios.com/downloads/nagioscore/docs/nagioscore/4/en/configmain.html).
 
-Please note that the `configuration` JSON object will be merged with any properties that are specified on the class which is annotated by this decorator.
+**`cgi?: Cgi`** a JSON object with any of the options in the [CGI file](https://assets.nagios.com/downloads/nagioscore/docs/nagioscore/4/en/configcgi.html) (optional)
 
-`@Contact(configuration: Contact)`
+**`resource?: Resource`** a JSON object with that can be used to specify $USERn$ macro definitions. It is highly recommended to use environment variables to protect sensitive information (you can use `process.env` in the JSON object) (optional)
 
-`@ContactGroup(configuration: ContactGroup)`
+### `@Contact(configuration: Contact)`
 
-`@Host(configuration: Host)`
+The Contact decorator tells the command-line interface that this is a [Contact object definition](https://assets.nagios.com/downloads/nagioscore/docs/nagioscore/4/en/objectdefinitions.html#contact). It will compile the class to a `contacts/${contact_name}.cfg` file in the output directory. 
 
-`@HostGroup(configuration: HostGroup)`
+**`configuration: Contact`** a JSON object with any of the options in the [contact object definition](https://assets.nagios.com/downloads/nagioscore/docs/nagioscore/4/en/objectdefinitions.html#contact).
 
-`@Service(configuration: Service)`
+### `@ContactGroup(configuration: ContactGroup)`
 
-`@ServiceGroup(configuration: ServiceGroup)`
+The ContactGroup decorator tells the command-line interface that this is a [ContactGroup object definition](https://assets.nagios.com/downloads/nagioscore/docs/nagioscore/4/en/objectdefinitions.html#contactgroup). It will compile the class to a `contactgroups/${contactgroup_name}.cfg` file in the output directory. 
 
-`@Include(ref: NagiosObj|InheritableNagiosObj)`
+**`configuration: ContactGroup`** a JSON object with any of the options in the [contactgroup object definition](https://assets.nagios.com/downloads/nagioscore/docs/nagioscore/4/en/objectdefinitions.html#contactgroup).
 
-`@Use(parent: InheritableNagiosObj, configuration: ObjectDefinition = {})`
+### `@Host(configuration: Host)`
+
+The Host decorator tells the command-line interface that this is a [host object definition](https://assets.nagios.com/downloads/nagioscore/docs/nagioscore/4/en/objectdefinitions.html#host). It will compile the class to a `hosts/${host_name}.cfg` file in the output directory.
+
+**`configuration: Host`** a JSON object with any of the options in the [host object definition](https://assets.nagios.com/downloads/nagioscore/docs/nagioscore/4/en/objectdefinitions.html#host).
+
+#### @HostGroup(configuration: HostGroup)
+
+#### @Service(configuration: Service)
+
+#### @ServiceGroup(configuration: ServiceGroup)
+
+#### @Include(ref: NagiosObj|InheritableNagiosObj)
+
+#### @Use(parent: InheritableNagiosObj, configuration: ObjectDefinition = {})
+
+> Please note: the `configuration` JSON object on each decorator will be merged with any properties that are specified on the class which is annotated by the decorator.
