@@ -11,3 +11,5 @@ If provided, the `cgi` and `resources` parameters will result in a `cgi.cfg` and
 `cgi?: Cgi` a JSON object with any of the options in the [CGI file](https://assets.nagios.com/downloads/nagioscore/docs/nagioscore/4/en/configcgi.html) (optional)
 
 `resource?: Resource` a JSON object with that can be used to specify $USERn$ macro definitions. It is highly recommended to use environment variables to protect sensitive information (you can use `process.env` in the JSON object) (optional)
+
+> Please note: the `configuration` JSON object on each decorator will be merged with any properties that are specified on the class which is annotated by the decorator.
