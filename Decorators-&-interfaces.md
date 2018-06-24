@@ -43,4 +43,3 @@ Here you will see many host object definition fields set to the class by the JSO
 
 #### @Use(parent: InheritableNagiosObj, configuration: ObjectDefinition = {})
 
-> Please note: the `configuration` JSON object on each decorator will be merged with any properties that are specified on the class which is annotated by the decorator.
