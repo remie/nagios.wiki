@@ -26,24 +26,9 @@ Here you will see many host object definition fields set to the class by the JSO
 ## Class decorators
 
 [@Nagios](http://github.com/remie/nagios/wiki/@Nagios)
-
-### `@Contact(configuration: Contact)`
-
-The Contact decorator tells the command-line interface that this is a [Contact object definition](https://assets.nagios.com/downloads/nagioscore/docs/nagioscore/4/en/objectdefinitions.html#contact). It will compile the class to a `contacts/${contact_name}.cfg` file in the output directory. 
-
-**`configuration: Contact`** a JSON object with any of the options in the [contact object definition](https://assets.nagios.com/downloads/nagioscore/docs/nagioscore/4/en/objectdefinitions.html#contact).
-
-### `@ContactGroup(configuration: ContactGroup)`
-
-The ContactGroup decorator tells the command-line interface that this is a [ContactGroup object definition](https://assets.nagios.com/downloads/nagioscore/docs/nagioscore/4/en/objectdefinitions.html#contactgroup). It will compile the class to a `contactgroups/${contactgroup_name}.cfg` file in the output directory. 
-
-**`configuration: ContactGroup`** a JSON object with any of the options in the [contactgroup object definition](https://assets.nagios.com/downloads/nagioscore/docs/nagioscore/4/en/objectdefinitions.html#contactgroup).
-
-### `@Host(configuration: Host)`
-
-The Host decorator tells the command-line interface that this is a [host object definition](https://assets.nagios.com/downloads/nagioscore/docs/nagioscore/4/en/objectdefinitions.html#host). It will compile the class to a `hosts/${host_name}.cfg` file in the output directory.
-
-**`configuration: Host`** a JSON object with any of the options in the [host object definition](https://assets.nagios.com/downloads/nagioscore/docs/nagioscore/4/en/objectdefinitions.html#host).
+[@Contact](http://github.com/remie/nagios/wiki/@Contact)
+[@Contactgroup](http://github.com/remie/nagios/wiki/@Contactgroup)
+[@Host](http://github.com/remie/nagios/wiki/@host)
 
 #### @HostGroup(configuration: HostGroup)
 
