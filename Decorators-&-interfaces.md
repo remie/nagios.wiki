@@ -26,8 +26,11 @@ Here you will see many host object definition fields set to the class by the JSO
 ## Class decorators
 
 [@Nagios](http://github.com/remie/nagios/wiki/@Nagios)
+
 [@Contact](http://github.com/remie/nagios/wiki/@Contact)
+
 [@Contactgroup](http://github.com/remie/nagios/wiki/@Contactgroup)
+
 [@Host](http://github.com/remie/nagios/wiki/@host)
 
 #### @HostGroup(configuration: HostGroup)
