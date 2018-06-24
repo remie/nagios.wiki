@@ -25,7 +25,7 @@ Here you will see many host object definition fields set to the class by the JSO
 
 ## Class decorators
 
-(@Nagios)[http://github.com/remie/nagios/wiki/@Nagios)
+[@Nagios](http://github.com/remie/nagios/wiki/@Nagios)
 
 ### `@Contact(configuration: Contact)`
 
