@@ -5,6 +5,7 @@
   * [@Contact](http://github.com/remie/nagios/wiki/@Contact)
   * [@Contactgroup](http://github.com/remie/nagios/wiki/@Contactgroup)
   * [@Host](http://github.com/remie/nagios/wiki/@Host)
+  * [@HostGroup](http://github.com/remie/nagios/wiki/@HostGroup)
 * [Object Classes](http://github.com/remie/nagios/wiki/Object-classes)
 * [Object inheritance](http://github.com/remie/nagios/wiki/Object-inheritance)
 * [Writing checks](http://github.com/remie/nagios/wiki/Writing-checks)
