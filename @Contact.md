@@ -1,4 +1,4 @@
-### `@Contact(configuration: Contact)`
+#### `@Contact(configuration: Contact)`
 
 The Contact decorator tells the command-line interface that this is a [Contact object definition](https://assets.nagios.com/downloads/nagioscore/docs/nagioscore/4/en/objectdefinitions.html#contact). It will compile the class to a `contacts/${contact_name}.cfg` file in the output directory. 
 
