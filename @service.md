@@ -8,6 +8,6 @@ The resulting file in the output directory after compilation will be located in 
 
 ##### Parameters
 
-`configuration: Host` a JSON object with any of the options in the [service object definition](https://assets.nagios.com/downloads/nagioscore/docs/nagioscore/4/en/objectdefinitions.html#service).
+`configuration: Service` a JSON object with any of the options in the [service object definition](https://assets.nagios.com/downloads/nagioscore/docs/nagioscore/4/en/objectdefinitions.html#service).
 
 > Please note: the `configuration` JSON object on each decorator will be merged with any properties that are specified on the class which is annotated by the decorator.
