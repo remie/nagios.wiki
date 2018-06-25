@@ -33,13 +33,12 @@ Here you will see many host object definition fields set to the class by the JSO
 
 [@Host](http://github.com/remie/nagios/wiki/@host)
 
-#### @HostGroup(configuration: HostGroup)
+[@HostGroup](http://github.com/remie/nagios/wiki/@hostgroup)
 
-#### @Service(configuration: Service)
+[@Service](http://github.com/remie/nagios/wiki/@service)
 
-#### @ServiceGroup(configuration: ServiceGroup)
+[@ServiceGroup](http://github.com/remie/nagios/wiki/@servicegroup)
 
-#### @Include(ref: NagiosObj|InheritableNagiosObj)
+[@Include](http://github.com/remie/nagios/wiki/@include)
 
-#### @Use(parent: InheritableNagiosObj, configuration: ObjectDefinition = {})
-
+[@Use](http://github.com/remie/nagios/wiki/@use)
