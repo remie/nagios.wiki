@@ -1,6 +1,6 @@
 #### `@Include(ref: NagiosObj|InheritableNagiosObj)`
 
-The include decorator tells the command-line interface that it should als compile the class object that was passed in the `ref` parameter. This is particularity useful for instances of TimeperiodObj where the object is not referenced in the class instance but in the decorator object definition instead.
+The include decorator tells the command-line interface that it should also compile the class object that was passed in the `ref` parameter. This is particularity useful for instances of TimeperiodObj where the object is not referenced in the class instance but in the decorator object definition instead.
 
 ##### Parameters
 
