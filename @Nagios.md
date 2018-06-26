@@ -13,3 +13,16 @@ If provided, the `cgi` and `resources` parameters will result in a `cgi.cfg` and
 `resource?: Resource` a JSON object with that can be used to specify $USERn$ macro definitions. It is highly recommended to use environment variables to protect sensitive information (you can use `process.env` in the JSON object) (optional)
 
 > Please note: the `configuration` JSON object on each decorator will be merged with any properties that are specified on the class which is annotated by the decorator.
+
+##### Example
+Given that the `nagios.cfg`, `cgi.cfg` and resources file together make up for a lot of properties, it is easiest to split them up in different files. In this example, the `nagios`, `cgi` and `resources` objects are imported from Typescript files which allows interface-based auto complete in the editor. However, it is also possible to import them as basic JSON files. 
+
+```typescript
+// Nagios configuration, CGI & Resources
+import { cgi } from './cgi.cfg';
+import { nagios as cfg } from './nagios.cfg';
+import { resources } from './resources.cfg';
+
+@Nagios(cfg, cgi, resources)
+export default class DefaultNagiosConfiguration extends NagiosCfg {}
+```
