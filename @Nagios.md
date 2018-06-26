@@ -26,3 +26,5 @@ import { resources } from './resources.cfg';
 @Nagios(cfg, cgi, resources)
 export default class DefaultNagiosConfiguration extends NagiosCfg {}
 ```
+
+> It is important that the Nagios entry point class is exported as the module default.
