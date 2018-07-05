@@ -42,3 +42,11 @@ Here you will see many host object definition fields set to the class by the JSO
 [@Include](http://github.com/remie/nagios/wiki/@include)
 
 [@Use](http://github.com/remie/nagios/wiki/@use)
+
+## Interfaces
+
+The project includes TypeScript interfaces for the [main Nagios configuration file](https://assets.nagios.com/downloads/nagioscore/docs/nagioscore/4/en/configmain.html), the [CGI configuration file](https://assets.nagios.com/downloads/nagioscore/docs/nagioscore/4/en/configcgi.html) and for each of the Nagios [object definitions](https://assets.nagios.com/downloads/nagioscore/docs/nagioscore/4/en/objectdefinitions.html).
+
+As Nagios is under active development, these properties can change. This project might not always be up-to-date with all properties available to the different versions of Nagios. As such, the interfaces are mostly used for guidance and IDE auto complete.
+
+If you wish to include Nagios configuration properties that are not defined in the interfaces you can do so be adding them to the `configuration` parameter in the decorator or as property on the class. Even better, you can create a pull request to make sure this project is up-to-date with Nagios documentation.
