@@ -1,6 +1,7 @@
 * [Introduction](http://github.com/remie/nagios/wiki/Home/)
 * [Getting started](http://github.com/remie/nagios/wiki/Getting-started)
-* [Decorators & Interfaces](http://github.com/remie/nagios/wiki/Decorators-&-interfaces)
+* [Main configuration](http://github.com/remie/nagios/wiki/Main-configuration)
+* [Object definitions](http://github.com/remie/nagios/wiki/Object-definitions)
   * [@Nagios](http://github.com/remie/nagios/wiki/@Nagios)
   * [@Contact](http://github.com/remie/nagios/wiki/@Contact)
   * [@Contactgroup](http://github.com/remie/nagios/wiki/@Contactgroup)
