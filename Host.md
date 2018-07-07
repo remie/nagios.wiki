@@ -17,7 +17,7 @@ The Host decorator tells the command-line interface that this is a [host object 
 
 #### `HostObj`
 
-<a name="class"></a>
+<a name="interface"></a>
 ## Interface
 
 #### `Host`
