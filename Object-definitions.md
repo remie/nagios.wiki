@@ -1,3 +1,8 @@
+To recreate Nagios object definitions in Typescript, a combination of decorators, classes and interfaces are used. There is a combination of those three for each object definition type (e.g. [@Host](http://github.com/remie/nagios/wiki/host#decorator), [HostObj](http://github.com/remie/nagios/wiki/host#class) and [Host](http://github.com/remie/nagios/wiki/host#interface).
+
+
+
+## About decorators
 Decorators are an experimental feature of TypeScript (as per [the docs](http://www.typescriptlang.org/docs/handbook/decorators.html)). The following list of decorates are all used to annotate a Class object. They will instruct the compiler that it is an Nagios object definition which should be processed.
 
 In addition, you can pass a JSON object to the constructor with the object definition properties that are listed in the [Nagios documentation](https://assets.nagios.com/downloads/nagioscore/docs/nagioscore/4/en/objectdefinitions.html). Interfaces with all available object definition fields are used for code completion in TypeScript enabled IDE's. 
