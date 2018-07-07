@@ -5,7 +5,7 @@
   * [@Nagios](http://github.com/remie/nagios/wiki/@Nagios)
   * [@Contact](http://github.com/remie/nagios/wiki/@Contact)
   * [@Contactgroup](http://github.com/remie/nagios/wiki/@Contactgroup)
-  * [@Host](http://github.com/remie/nagios/wiki/@Host)
+  * [Host](http://github.com/remie/nagios/wiki/Host)
   * [@HostGroup](http://github.com/remie/nagios/wiki/@HostGroup)
   * [@Service](http://github.com/remie/nagios/wiki/@service)
   * [@ServiceGroup](http://github.com/remie/nagios/wiki/@ServiceGroup)
